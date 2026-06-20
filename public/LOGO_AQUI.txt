@@ -1,0 +1,7 @@
+Coloca aquí el sello de madera de El Pelitos con el nombre exacto: logo.png
+
+- Ruta final: /public/logo.png
+- Si el archivo no existe o no carga, la web muestra automáticamente
+  el texto "La Barbería / El Pelitos" como respaldo (no se rompe nada).
+- Recomendado: PNG con fondo transparente. El sello redondo se ve genial
+  recortado (sin margen blanco alrededor).

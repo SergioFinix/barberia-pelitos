@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-parchment-100 bg-paper text-walnut-800 antialiased;
+    background-size: 16px 16px;
+  }
+
+  ::selection {
+    @apply bg-barber-500/25 text-walnut-900;
+  }
+}
+
+@layer utilities {
+  /* Título condensado vintage */
+  .display {
+    @apply font-heading uppercase leading-[0.95] tracking-tight;
+  }
+  /* Marca en gótica */
+  .gothic {
+    @apply font-black;
+  }
+}
+
+/* Scrollbar acorde a la madera */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #e7d5ba;
+}
+::-webkit-scrollbar-thumb {
+  background: #a87c4f;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7a5734;
+}
