@@ -8,9 +8,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <span className="inline-flex rounded-sm bg-parchment-50 p-3">
-              <Logo className="h-16 w-auto" tone="dark" />
-            </span>
+            <Logo className="h-20 w-auto" tone="dark" />
             <p className="mt-4 max-w-xs text-sm text-parchment-100/60">
               {BUSINESS.claim} Barbería de oficio en {BUSINESS.city}. Cortes para
               toda la familia.

@@ -32,7 +32,7 @@ export function Header() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
         <a href="#top" aria-label="Inicio">
-          <Logo className="h-16 w-auto" textClassName="text-2xl" tone="dark" />
+          <Logo className="h-20 w-auto" textClassName="text-2xl" tone="dark" />
         </a>
 
         <nav className="hidden items-center gap-9 lg:flex">
